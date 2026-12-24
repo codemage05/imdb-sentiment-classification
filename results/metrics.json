@@ -1,0 +1,57 @@
+{
+  "seed": 20261224,
+  "csv_sha256": "dfc447764f82be365fa9c2beef4e8df89d3919e3da95f5088004797d79695aa2",
+  "rows": 50000,
+  "train": 29746,
+  "validation": 9916,
+  "test": 9916,
+  "validation_models": {
+    "Logistic regression": {
+      "accuracy": 0.8934045986284792,
+      "macro_f1": 0.8933902596065044,
+      "fit_seconds": 2.511
+    },
+    "Linear SVM": {
+      "accuracy": 0.8845300524405002,
+      "macro_f1": 0.8845250906170511,
+      "fit_seconds": 4.563
+    },
+    "Multinomial naive Bayes": {
+      "accuracy": 0.8552843888664784,
+      "macro_f1": 0.8552621189085227,
+      "fit_seconds": 0.05
+    },
+    "Random forest": {
+      "accuracy": 0.8509479628882614,
+      "macro_f1": 0.8509417535843102,
+      "fit_seconds": 136.903
+    }
+  },
+  "selected_by_macro_f1": "Logistic regression",
+  "test_metrics": {
+    "accuracy": 0.8993545784590561,
+    "macro_f1": 0.8993412742795892,
+    "positive_precision": 0.8937264991094399,
+    "positive_recall": 0.9073739200321479,
+    "roc_auc": 0.9609375022247509,
+    "confusion_actual_rows_negative_first": [
+      [
+        4402,
+        537
+      ],
+      [
+        461,
+        4516
+      ]
+    ]
+  },
+  "refit_with_vectorizer_seconds": 125.345,
+  "python": "3.12.16",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3"
+  }
+}
