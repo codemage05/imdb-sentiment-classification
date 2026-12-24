@@ -26,7 +26,7 @@ Only the selected model was evaluated on this test split. Its macro F1 was **0.8
 | Negative | 4,402 | 537 |
 | Positive | 461 | 4,516 |
 
-This run uses a new split of an existing corpus. Some reviews may have appeared in earlier experiments. These scores describe this split and do not establish performance on another source of reviews. The [previous notebook](https://github.com/codemage05/Sentiment-Analysis-of-Movie-Reviews-using-SVM/blob/5ba600ed766c332f184c9c713bacc3ac1c3e1521/notebooks/Copy%20of%20sentiment_analysis_svm.ipynb) and files in `models/` belong to the older SVM experiment. The current pipeline trains from scratch.
+This run uses a new split of an existing corpus. Some reviews may have appeared in earlier experiments. These scores describe this split and do not establish performance on another source of reviews. The [previous notebook](https://github.com/codemage05/imdb-sentiment-classification/blob/5ba600ed766c332f184c9c713bacc3ac1c3e1521/notebooks/Copy%20of%20sentiment_analysis_svm.ipynb) and files in `models/` belong to the older SVM experiment. The current pipeline trains from scratch.
 
 ## Reproduce the comparison
 
@@ -37,7 +37,7 @@ python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 mkdir -p data/raw
-curl -fL 'https://raw.githubusercontent.com/codemage05/EDA_Project/d10773011254adc91d6c9eb23bc7e9ef51c68c9f/Dataset/IMDB%20Dataset.csv' -o data/raw/movie_reviews.csv
+curl -fL 'https://raw.githubusercontent.com/codemage05/imdb-review-eda/d10773011254adc91d6c9eb23bc7e9ef51c68c9f/Dataset/IMDB%20Dataset.csv' -o data/raw/movie_reviews.csv
 echo 'dfc447764f82be365fa9c2beef4e8df89d3919e3da95f5088004797d79695aa2  data/raw/movie_reviews.csv' | sha256sum -c -
 python -m unittest discover -s tests
 python -m src.train --save-model
